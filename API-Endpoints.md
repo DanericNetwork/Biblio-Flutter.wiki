@@ -100,3 +100,62 @@ Please note that if no grant exists on the current item it will create a new gra
 </details>
 
 ------------------------------------------------------------------------------------------
+
+<details>
+<summary><code>Book Object</code></summary>
+
+```json
+{
+            "id": 1,
+            "identifier": "ITM9272651163273234",
+            "type": "book",
+            "name": "Test book",
+            "author_id": 1,
+            "publisher": null,
+            "description": "This is a test book",
+            "category_id": "action",
+            "ISBN": "3532534543534",
+            "rating_id": null,
+            "borrowing_time": null,
+            "modified_kind": "I",
+            "modified_user": 1,
+            "created_at": "2024-02-01T10:17:01.000000Z",
+            "updated_at": "2024-02-01T10:17:01.000000Z",
+            "grants": [],
+            "author": {
+                "id": 1,
+                "name": "Unknown",
+                "modified_kind": "I",
+                "modified_user": 1,
+                "created_at": "2024-02-01T10:14:44.000000Z",
+                "updated_at": "2024-02-01T10:14:44.000000Z"
+            },
+            "category": null,
+            "age_rating": "0-4 years",
+            "images": []
+        }
+```
+
+To note: If Grants array is empty it currently is free to grant. 
+
+</details
+
+------------------------------------------------------------------------------------------
+
+<details>
+<summary><code>Grant Object</code></summary>
+
+```json
+{
+        "user_id": 2,
+        "item_id": 8,
+        "borrowed_date": "2024-02-01T12:27:47.450949Z",
+        "return_date": null,
+        "modified_kind": "I",
+        "modified_user": 2,
+        "updated_at": "2024-02-01T12:27:47.000000Z",
+        "created_at": "2024-02-01T12:27:47.000000Z",
+        "id": 7
+    }
+```
+</details
