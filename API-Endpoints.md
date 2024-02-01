@@ -3,7 +3,7 @@
 #### Searching items
 
 <details>
- <summary><code>POST</code> <code><b>/</b></code> <code>(Searches items)</code></summary>
+ <summary><code>POST</code> <code><b>/api/item/search</b></code> <code>(Searches items)</code></summary>
 
 ##### Authorization Header
 
@@ -32,7 +32,7 @@
 #### Storing items
 
 <details>
- <summary><code>POST</code> <code><b>/</b></code> <code>(Stores items in DB)</code></summary>
+ <summary><code>POST</code> <code><b>/api/item/store</b></code> <code>(Stores items in DB)</code></summary>
 
 ##### Authorization Header
 
@@ -64,7 +64,7 @@
 #### Grant/Return item
 
 <details>
- <summary><code>POST</code> <code><b>/</b></code> <code>(Grants or returns item)</code></summary>
+ <summary><code>POST</code> <code><b>/api/item/grant</b></code> <code>(Grants or returns item)</code></summary>
 
 ##### Authorization Header
 
